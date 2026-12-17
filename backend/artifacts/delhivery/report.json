@@ -1,0 +1,27 @@
+{
+  "definition": "delayed = actual_time > 2.59 x osrm_time",
+  "rows": {
+    "fit": 16875,
+    "validation": 4219,
+    "test": 5274
+  },
+  "test_delay_rate": 0.25180128934395146,
+  "threshold": 0.31000000000000005,
+  "classifier": {
+    "roc_auc": 0.7607958761045194,
+    "pr_auc": 0.5386884976960421,
+    "brier": 0.15526014521865142,
+    "precision": 0.4609286523216308,
+    "recall": 0.6129518072289156,
+    "f1": 0.5261797026502909
+  },
+  "baseline_route_rate": {
+    "roc_auc": 0.8292230312532441,
+    "pr_auc": 0.6591173042874354
+  },
+  "time_mae_minutes": {
+    "model": 39.859701257377885,
+    "osrm_only": 106.7062950322336,
+    "osrm_x_median_ratio": 49.38433826317785
+  }
+}

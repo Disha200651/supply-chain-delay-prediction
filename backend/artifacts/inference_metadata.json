@@ -1,0 +1,159 @@
+{
+  "model_key": "gradient_boosting_calibrated",
+  "model_name": "Calibrated Gradient Boosting",
+  "regression_key": "gradient_boosting",
+  "regression_name": "Gradient Boosting Regressor",
+  "threshold": 0.5,
+  "trained_at": "2026-12-15T12:08:26.885571+00:00",
+  "global_delay_rate": 0.3411875589066918,
+  "supplier_rates": {
+    "Aravalli ColdChain & Cargo": 0.40841641779180815,
+    "BharatRoad Logistics": 0.35472113327224086,
+    "Coromandel Rapid Logistics": 0.3648340594658581,
+    "Deccan Cargo Movers": 0.32087039485719976,
+    "Ganga Bulk Carriers": 0.29852454802501927,
+    "Kaveri Express Supply": 0.3476239117168597,
+    "Malabar Coastal Freight": 0.36295515536977213,
+    "Narmada Industrial Supply": 0.34211302244803005,
+    "Sahyadri Freight Lines": 0.31338293570347053,
+    "Vindhya TransLogix": 0.3091788813416101
+  },
+  "route_rates": {
+    "Ahmedabad, GJ → Mumbai, MH": 0.41448187292702404,
+    "Bengaluru, KA → Chennai, TN": 0.5069923276617557,
+    "Bengaluru, KA → Hyderabad, TS": 0.37914488904121324,
+    "Chennai, TN → Kolkata, WB": 0.1869356909669576,
+    "Delhi NCR → Ahmedabad, GJ": 0.2557592142467384,
+    "Delhi NCR → Kolkata, WB": 0.1752015917897162,
+    "Hubballi, KA → Bengaluru, KA": 0.4181491517436381,
+    "Hubballi, KA → Mumbai, MH": 0.3283484067619869,
+    "Jaipur, RJ → Lucknow, UP": 0.3911360497994433,
+    "Kochi, KL → Chennai, TN": 0.3121907765929192,
+    "Mumbai, MH → Bengaluru, KA": 0.263254751309369,
+    "Mumbai, MH → Delhi NCR": 0.19394095832603167,
+    "Pune, MH → Hyderabad, TS": 0.4213686079389781,
+    "Surat, GJ → Indore, MP": 0.4502522794421869,
+    "Visakhapatnam, AP → Hyderabad, TS": 0.3318050874082121
+  },
+  "suppliers": [
+    "Aravalli ColdChain & Cargo",
+    "BharatRoad Logistics",
+    "Coromandel Rapid Logistics",
+    "Deccan Cargo Movers",
+    "Ganga Bulk Carriers",
+    "Kaveri Express Supply",
+    "Malabar Coastal Freight",
+    "Narmada Industrial Supply",
+    "Sahyadri Freight Lines",
+    "Vindhya TransLogix"
+  ],
+  "shipping_methods": [
+    "Air Cargo",
+    "Coastal Ship",
+    "Rail Cargo",
+    "Surface FTL",
+    "Surface PTL"
+  ],
+  "routes": [
+    "Ahmedabad, GJ → Mumbai, MH",
+    "Bengaluru, KA → Chennai, TN",
+    "Bengaluru, KA → Hyderabad, TS",
+    "Chennai, TN → Kolkata, WB",
+    "Delhi NCR → Ahmedabad, GJ",
+    "Delhi NCR → Kolkata, WB",
+    "Hubballi, KA → Bengaluru, KA",
+    "Hubballi, KA → Mumbai, MH",
+    "Jaipur, RJ → Lucknow, UP",
+    "Kochi, KL → Chennai, TN",
+    "Mumbai, MH → Bengaluru, KA",
+    "Mumbai, MH → Delhi NCR",
+    "Pune, MH → Hyderabad, TS",
+    "Surat, GJ → Indore, MP",
+    "Visakhapatnam, AP → Hyderabad, TS"
+  ],
+  "route_distances": {
+    "Mumbai, MH → Bengaluru, KA": 985,
+    "Mumbai, MH → Delhi NCR": 1420,
+    "Bengaluru, KA → Chennai, TN": 350,
+    "Bengaluru, KA → Hyderabad, TS": 570,
+    "Chennai, TN → Kolkata, WB": 1670,
+    "Delhi NCR → Kolkata, WB": 1530,
+    "Delhi NCR → Ahmedabad, GJ": 950,
+    "Pune, MH → Hyderabad, TS": 560,
+    "Ahmedabad, GJ → Mumbai, MH": 530,
+    "Hubballi, KA → Mumbai, MH": 580,
+    "Hubballi, KA → Bengaluru, KA": 410,
+    "Kochi, KL → Chennai, TN": 690,
+    "Jaipur, RJ → Lucknow, UP": 575,
+    "Visakhapatnam, AP → Hyderabad, TS": 620,
+    "Surat, GJ → Indore, MP": 450
+  },
+  "medians": {
+    "distance_km": 586.8,
+    "order_quantity": 51.0,
+    "order_value": 134741.02,
+    "promised_days": 4.0,
+    "dispatch_day_of_week": 3.0,
+    "dispatch_month": 6.0
+  },
+  "modes": {
+    "supplier": "BharatRoad Logistics",
+    "shipping_method": "Surface PTL",
+    "route": "Hubballi, KA → Mumbai, MH",
+    "origin_region": "Bengaluru, KA",
+    "destination_region": "Hyderabad, TS"
+  },
+  "percentile_99": {
+    "distance_km": 1751.3599999999994,
+    "order_quantity": 281.22999999999956,
+    "order_value": 955623.7411999998,
+    "promised_days": 9.0
+  },
+  "feature_labels": {
+    "supplier": "Supplier",
+    "shipping_method": "Shipping method",
+    "route": "Route",
+    "origin_region": "Origin region",
+    "destination_region": "Destination region",
+    "distance_km": "Distance",
+    "order_quantity": "Order quantity",
+    "order_value": "Order value",
+    "promised_days": "Promised days",
+    "dispatch_day_of_week": "Dispatch weekday",
+    "dispatch_month": "Dispatch month",
+    "implied_avg_speed_kmh": "Implied avg speed",
+    "value_per_unit": "Value per unit",
+    "is_peak_season": "Peak season",
+    "is_monsoon_window": "Monsoon window",
+    "route_hist_avg_days": "Route avg days",
+    "schedule_buffer_ratio": "Schedule buffer ratio",
+    "supplier_hist_late_rate": "Supplier late rate",
+    "route_method_late_rate": "Route-method late rate"
+  },
+  "class_metrics": {
+    "gradient_boosting_calibrated": {
+      "threshold": 0.5,
+      "accuracy": 0.7412,
+      "precision": 0.7234,
+      "recall": 0.5466,
+      "f1_score": 0.6227,
+      "roc_auc": 0.8066,
+      "confusion": {
+        "tp": 340,
+        "fp": 130,
+        "tn": 840,
+        "fn": 282
+      },
+      "flagged_pct": 29.52,
+      "name": "Calibrated Gradient Boosting"
+    }
+  },
+  "regression_metrics": {
+    "gradient_boosting": {
+      "mae": 1.3096,
+      "rmse": 1.6271,
+      "r2": -0.2038,
+      "name": "Gradient Boosting Regressor"
+    }
+  }
+}

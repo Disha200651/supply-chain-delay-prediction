@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f8f9fa;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f8f9fa;
+  color: #111827;
+  font-family: "IBM Plex Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: #cee8e4;
+  color: #111827;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-surface shadow-card;
+  }
+
+  .page-shell {
+    @apply mx-auto w-full max-w-[1560px] px-5 pb-10 pt-6 sm:px-7 lg:px-9;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[10px] font-semibold uppercase tracking-[0.12em] text-muted;
+  }
+
+  .field-input {
+    @apply h-10 w-full rounded-lg border border-line bg-white px-3 text-[13px] font-medium text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/10;
+  }
+
+  .field-select {
+    @apply h-10 w-full appearance-none rounded-lg border border-line bg-white pl-3 pr-9 text-[13px] font-medium text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/10;
+  }
+
+  .btn-primary {
+    @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-brand px-4 text-[13px] font-semibold text-white transition hover:bg-brand-hover focus:outline-none focus:ring-2 focus:ring-brand/25 disabled:bg-slate-400;
+  }
+
+  .btn-secondary {
+    @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 text-[13px] font-semibold text-ink transition hover:border-slate-300 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-brand/15 disabled:text-slate-400;
+  }
+
+  .btn-ghost {
+    @apply inline-flex h-9 items-center justify-center gap-2 rounded-lg px-2.5 text-[12px] font-semibold text-muted transition hover:bg-slate-100 hover:text-ink;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-md border px-2 py-[3px] text-[10px] font-semibold uppercase tracking-[0.06em];
+  }
+
+  .table-head {
+    @apply border-b border-line bg-slate-50/70 text-left text-[10px] font-semibold uppercase tracking-[0.1em] text-muted;
+  }
+
+  .table-cell {
+    @apply border-b border-slate-100 px-4 py-3 text-[12px] text-ink;
+  }
+
+  .chart-tooltip {
+    @apply rounded-lg border border-line bg-white px-3 py-2 text-[11px] shadow-float;
+  }
+}
+
+.recharts-cartesian-axis-tick-value {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+.recharts-default-tooltip {
+  border-radius: 8px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 12px 30px rgba(17, 24, 39, 0.1) !important;
+  font-size: 11px !important;
+}
+
+.risk-track {
+  background-image: linear-gradient(90deg, #15803d 0 35%, #d97706 35% 65%, #b91c1c 65% 100%);
+}
+
+input[type="range"] {
+  accent-color: #0f766e;
+}
